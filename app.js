@@ -15,6 +15,13 @@ app.get("/api/test", (req, res) => {
         timestamp: new Date()
     });
 });
+app.get("/api/narender", (req, res) => {
+    res.json({
+        success: true,
+        message: "Hello this is narender!",
+        timestamp: new Date()
+    });
+});
 
 app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
