@@ -18,7 +18,7 @@ app.get("/api/test", (req, res) => {
 app.get("/api/narender", (req, res) => {
     res.json({
         success: true,
-        message: "Hello this is narender!",
+        message: "Hello this is narender! updated",
         timestamp: new Date()
     });
 });
