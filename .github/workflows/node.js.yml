@@ -26,5 +26,5 @@ jobs:
         cache: 'npm'
     - run: npm ci
     - run: npm run build --if-present
-    - run: pm2 start app.js --name aws-first --update-env
+    - run: pm2 restart aws-first || pm2 start app.js --name aws-first --update-env
     - run: pm2 save
